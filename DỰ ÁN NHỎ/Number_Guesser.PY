@@ -37,4 +37,4 @@ while True:
             else:
                 break
         A=[maxt,minp]
-        
+        asd
